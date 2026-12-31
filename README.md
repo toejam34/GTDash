@@ -1,9 +1,54 @@
-The is a custom dash design for the GARW IC7.  Learn more about how to insall this dash and discover other dash designs at the GARW discord:  https://discord.gg/wXceyn9BMZ
+# GTDash
 
-This dash includes customizations with showing/hiding RPM tach numbers, changing the speed/rpm placements, toggling visibility of various gagues, and enabling a speed/rpm peak guage in any position for more race inspired layouts. Changing the various units for US/EU preferences (MI/KM,PSI/BAR,C/F, MPH & KM/H) is also included.  Please leave feedback for additional features. Enjoy!
+A blue-sweep GT tachometer dash for the GARW IC7. To install it, or to find other designs, join the [GARW Discord](https://discord.gg/wXceyn9BMZ).
 
-<img width="763" height="457" alt="Screenshot 2026-06-22 at 22 45 29" src="https://github.com/user-attachments/assets/59d1bfa5-6e1f-4138-a3ff-7a276a947d8d" />
-<img width="764" height="466" alt="Screenshot 2026-06-22 at 22 45 43" src="https://github.com/user-attachments/assets/735c1217-77c8-4d69-881a-d9aa17bec463" />
-<img width="765" height="458" alt="Screenshot 2026-06-22 at 22 46 21" src="https://github.com/user-attachments/assets/ce2cf022-13c4-4e42-986f-0ae3f23b2b82" />
-<img width="760" height="461" alt="Screenshot 2026-06-22 at 22 49 12" src="https://github.com/user-attachments/assets/81458196-2743-4971-8d36-7ebc0843a5db" />
-<img width="499" height="417" alt="Screenshot 2026-06-22 at 22 46 33" src="https://github.com/user-attachments/assets/28a60152-4f81-40a0-9e79-bce59bd69483" />
+![GTDash at 6720 rpm with the first two shift lights on](docs/main.png)
+
+Everything below is set from the dash's own menu: units (km/h or mph, km or miles, °C or °F, bar or PSI, AFR or lambda), warning limits, colours, and which gauges are shown.
+
+## Tyre pressures and temperatures
+
+![Tyre card in the bottom left corner](docs/tyre-pressure.png)
+
+![Tyre card in its normal state, and showing cold, low battery, alarm and hot](docs/tyre-states.png)
+
+Needs IC7 firmware 6.03 or later and a TPMS receiver. With **TIRES** on AUTO, the card appears once there is tyre data. It replaces one corner gauge, and **TIRE POSITION** picks which.
+
+- Blue (your accent colour): cold
+- Green: in the temperature window
+- Orange: hot
+- Flashing red: pressure alarm
+- Yellow edge and battery icon: sensor battery low (CAN receivers only)
+
+## Intake air or oil temperature
+
+![The same gauge set to IAT and to oil temp](docs/temp-switch.png)
+
+**TEMP INPUT** tells the dash what is wired to the IC7's oil-temp input. The gauge, peak card and menu rename themselves, and each choice keeps its own high and low limits.
+
+## Peaks, and speed or rpm first
+
+![Peak card in the top left corner, with speed above rpm](docs/peak-and-swap.png)
+
+The peak card shows the session's highest readings in any corner. **RPM/SPEED SWAP** puts speed on top.
+
+## Any accent colour
+
+![Blue, red, green and amber colour schemes](docs/colours.png)
+
+## Settings menu
+
+![Settings menu with a live preview](docs/settings.png)
+
+| Button | Action |
+| --- | --- |
+| Up | Open the menu |
+| Left / Right | Choose a setting |
+| Up / Down | Change it (hold to go faster) |
+| Up on EXIT | Save and close |
+
+Other settings include battery voltage offset, V-SHIFT to move the dash up or down, a night dimmer, fuel smoothing, RACE / SPORT mode buttons, and hiding the tach numbers or shift lights.
+
+## Files
+
+Copy `GTDash.qml`, `GTDash.qml.png` and the whole `assets` folder to the IC7. The `docs` folder only holds the pictures above, which were rendered on a desktop with simulated data.
